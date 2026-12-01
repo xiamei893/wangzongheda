@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xiamei893.github.io/wangzongheda/sitemap.xml
